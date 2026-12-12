@@ -14109,13 +14109,13 @@
     ]
   },
   "blogread.cn": {
-    "_name": "技术头条",
+    "_name": "IT博客技术大学习",
     ".": [
       {
         "title": "最新文章",
         "docs": "https://docs.rsshub.app/routes/blogread",
         "source": [
-          "/news/newest.php"
+          "/it/newest"
         ],
         "target": "/blogread/newest"
       }
@@ -22584,6 +22584,19 @@
           "/"
         ],
         "target": "/fda/cdrh"
+      }
+    ]
+  },
+  "feedtrade.com.cn": {
+    "_name": "中国饲料行业信息网",
+    "www": [
+      {
+        "title": "饲料周报",
+        "docs": "https://docs.rsshub.app/routes/feedtrade",
+        "source": [
+          "/module/subscription/web/project/index"
+        ],
+        "target": "/feedtrade/weekly"
       }
     ]
   },
@@ -36050,7 +36063,7 @@
   },
   "my-formosa.com.tw": {
     "_name": "美麗島電子報",
-    "m": [
+    ".": [
       {
         "title": "首頁",
         "docs": "https://docs.rsshub.app/routes/my-formosa",
@@ -36134,6 +36147,19 @@
           "/"
         ],
         "target": "/myfigurecollection/:category?/:language?"
+      }
+    ]
+  },
+  "nahs.org.cn": {
+    "_name": "全国畜牧总站",
+    "www": [
+      {
+        "title": "监测预警",
+        "docs": "https://docs.rsshub.app/routes/nahs",
+        "source": [
+          "/jcyj/:category/"
+        ],
+        "target": "/nahs/jcyj/:category"
       }
     ]
   },
@@ -52441,6 +52467,29 @@
       }
     ]
   },
+  "zju.edu.cn": {
+    "_name": "浙江大学",
+    "zjumaa": [
+      {
+        "title": "展览信息",
+        "docs": "https://docs.rsshub.app/routes/zju",
+        "source": [
+          "/:type/list.htm",
+          "/:type"
+        ],
+        "target": "/zju/zjumaa/exhibition/:type"
+      },
+      {
+        "title": "通知公告",
+        "docs": "https://docs.rsshub.app/routes/zju",
+        "source": [
+          "/71798/list.htm",
+          "/71798"
+        ],
+        "target": "/zju/zjumaa/notice"
+      }
+    ]
+  },
   "zjut.edu.cn": {
     "_name": "浙江工业大学",
     "www": [
@@ -52812,7 +52861,7 @@
       }
     ]
   },
-  "hao6v.me": {
+  "hao6v.cc": {
     "_name": "6v 电影",
     "www": [
       {
