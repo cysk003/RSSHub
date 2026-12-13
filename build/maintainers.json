@@ -229,10 +229,6 @@
     "DIYgod",
     "DFobain"
   ],
-  "/foreverblog/feeds": [
-    "7Wate",
-    "a180285"
-  ],
   "/forwardfuture/daily": [
     "ovo-Tim"
   ],
@@ -9390,9 +9386,6 @@
   ],
   "/xjtu/zs/:category{.+}?": [
     "nczitzk"
-  ],
-  "/xmanhua/:uid": [
-    "Ye11"
   ],
   "/xml/": [
     "AboutRSS"
