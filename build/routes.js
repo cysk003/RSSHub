@@ -2843,6 +2843,45 @@ export default {
     "url": "app.follow.is",
     "lang": "en"
   },
+  "foreverblog": {
+    "routes": {
+      "/feeds": {
+        "path": "/feeds",
+        "categories": [
+          "blog"
+        ],
+        "example": "/foreverblog/feeds",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.foreverblog.cn/feeds.html"
+            ]
+          }
+        ],
+        "name": "最新文章",
+        "maintainers": [
+          "7Wate",
+          "a180285"
+        ],
+        "url": "www.foreverblog.cn/feeds.html",
+        "location": "feeds.ts",
+        "module": () => import('@/routes/foreverblog/feeds.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "十年之约",
+    "url": "www.foreverblog.cn",
+    "lang": "zh-CN"
+  },
   "forwardfuture": {
     "routes": {
       "/daily": {
@@ -132014,6 +132053,46 @@ export default {
     "apiRoutes": {},
     "name": "西安交通大学",
     "url": "2yuan.xjtu.edu.cn",
+    "lang": "zh-CN"
+  },
+  "xmanhua": {
+    "routes": {
+      "/:uid": {
+        "path": "/:uid",
+        "categories": [
+          "anime"
+        ],
+        "example": "/xmanhua/73xm",
+        "parameters": {
+          "uid": "漫画 id,在浏览器中可见，例如鬼灭之刃对应的 id 为 `73xm`"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "nsfw": true
+        },
+        "radar": [
+          {
+            "source": [
+              "xmanhua.com/:uid"
+            ]
+          }
+        ],
+        "name": "最新动态",
+        "maintainers": [
+          "Ye11"
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/xmanhua/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "X 漫画",
+    "url": "xmanhua.com",
     "lang": "zh-CN"
   },
   "xml": {
