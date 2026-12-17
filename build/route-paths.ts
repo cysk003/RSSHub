@@ -1823,6 +1823,7 @@ export type RoutePath =
   | `/icity/imuseum/:city/:type?`
   | `/icourse163/newest`
   | `/idaily/:language?`
+  | `/idaily/today/:language?`
   | `/idolmaster/news/:routeParams?`
   | `/idolypride/news`
   | `/idownloadblog/`
@@ -3630,6 +3631,7 @@ export type RoutePath =
   | `/unipd/ilbolive/news`
   | `/uniqlo/new/:country/:category`
   | `/unit-image/films/:type?`
+  | `/unitree/news/:lang?`
   | `/unraid/community-apps`
   | `/unusualwhales/news`
   | `/upc/jsj/:type`

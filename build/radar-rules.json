@@ -5440,6 +5440,29 @@
       }
     ]
   },
+  "unitree.com": {
+    "_name": "Unitree Robotics",
+    "www": [
+      {
+        "title": "News (CN)",
+        "docs": "https://docs.rsshub.app/routes/unitree",
+        "source": [
+          "/cn/news",
+          "/cn/news/:id"
+        ],
+        "target": "/unitree/news/cn"
+      },
+      {
+        "title": "News (EN)",
+        "docs": "https://docs.rsshub.app/routes/unitree",
+        "source": [
+          "/news",
+          "/news/:id"
+        ],
+        "target": "/unitree/news/en"
+      }
+    ]
+  },
   "vcb-s.com": {
     "_name": "VCB-Studio",
     ".": [
@@ -6246,64 +6269,6 @@
           "/"
         ],
         "target": "/kuaidi100/company"
-      }
-    ]
-  },
-  "landiannews.com": {
-    "_name": "蓝点网",
-    "www": [
-      {
-        "title": "分类",
-        "docs": "https://docs.rsshub.app/routes/landiannews",
-        "source": [
-          "/:slug"
-        ],
-        "target": "/landiannews/category/:slug"
-      },
-      {
-        "title": "首页",
-        "docs": "https://docs.rsshub.app/routes/landiannews",
-        "source": [
-          "/"
-        ],
-        "target": "/landiannews/"
-      },
-      {
-        "title": "标签",
-        "docs": "https://docs.rsshub.app/routes/landiannews",
-        "source": [
-          "/archives/tag/:slug"
-        ],
-        "target": "/landiannews/tag/:slug"
-      }
-    ]
-  },
-  "landian.news": {
-    "_name": "蓝点网",
-    "www": [
-      {
-        "title": "分类",
-        "docs": "https://docs.rsshub.app/routes/landiannews",
-        "source": [
-          "/:slug"
-        ],
-        "target": "/landiannews/category/:slug"
-      },
-      {
-        "title": "首页",
-        "docs": "https://docs.rsshub.app/routes/landiannews",
-        "source": [
-          "/"
-        ],
-        "target": "/landiannews/"
-      },
-      {
-        "title": "标签",
-        "docs": "https://docs.rsshub.app/routes/landiannews",
-        "source": [
-          "/archives/tag/:slug"
-        ],
-        "target": "/landiannews/tag/:slug"
       }
     ]
   },
@@ -11962,48 +11927,6 @@
           "/"
         ],
         "target": "/annualreviews/:id"
-      }
-    ]
-  },
-  "anthropic.com": {
-    "_name": "Anthropic",
-    "www": [
-      {
-        "title": "Engineering",
-        "docs": "https://docs.rsshub.app/routes/anthropic",
-        "source": [
-          "/engineering",
-          "/"
-        ],
-        "target": "/anthropic/engineering"
-      },
-      {
-        "title": "News",
-        "docs": "https://docs.rsshub.app/routes/anthropic",
-        "source": [
-          "/news",
-          "/"
-        ],
-        "target": "/anthropic/news"
-      },
-      {
-        "title": "Research",
-        "docs": "https://docs.rsshub.app/routes/anthropic",
-        "source": [
-          "/research",
-          "/"
-        ],
-        "target": "/anthropic/research"
-      }
-    ],
-    "red": [
-      {
-        "title": "Frontier Red Team",
-        "docs": "https://docs.rsshub.app/routes/anthropic",
-        "source": [
-          "/"
-        ],
-        "target": "/anthropic/red"
       }
     ]
   },
@@ -28066,6 +27989,14 @@
   "idai.ly": {
     "_name": "iDaily",
     ".": [
+      {
+        "title": "每日环球视野",
+        "docs": "https://docs.rsshub.app/routes/idaily",
+        "source": [
+          "/"
+        ],
+        "target": "/idaily/"
+      },
       {
         "title": "每日环球视野",
         "docs": "https://docs.rsshub.app/routes/idaily",
@@ -53360,6 +53291,47 @@
       }
     ]
   },
+  "anthropic.com": {
+    "_name": "Anthropic",
+    "www": [
+      {
+        "title": "Engineering",
+        "docs": "https://docs.rsshub.app/routes/anthropic",
+        "source": [
+          "/engineering",
+          "/"
+        ],
+        "target": "/anthropic/engineering"
+      },
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/anthropic",
+        "source": [
+          "/news",
+          "/"
+        ],
+        "target": "/anthropic/news"
+      },
+      {
+        "title": "Frontier Red Team",
+        "docs": "https://docs.rsshub.app/routes/anthropic",
+        "source": [
+          "/research/team/frontier-red-team",
+          "/"
+        ],
+        "target": "/anthropic/red"
+      },
+      {
+        "title": "Research",
+        "docs": "https://docs.rsshub.app/routes/anthropic",
+        "source": [
+          "/research",
+          "/"
+        ],
+        "target": "/anthropic/research"
+      }
+    ]
+  },
   "apnews.com": {
     "_name": "AP News",
     ".": [
@@ -60047,6 +60019,64 @@
           "/posts/popular"
         ],
         "target": "/kemono/posts/popular"
+      }
+    ]
+  },
+  "landiannews.com": {
+    "_name": "蓝点网",
+    "www": [
+      {
+        "title": "分类",
+        "docs": "https://docs.rsshub.app/routes/landiannews",
+        "source": [
+          "/:slug"
+        ],
+        "target": "/landiannews/category/:slug"
+      },
+      {
+        "title": "首页",
+        "docs": "https://docs.rsshub.app/routes/landiannews",
+        "source": [
+          "/"
+        ],
+        "target": "/landiannews/"
+      },
+      {
+        "title": "标签",
+        "docs": "https://docs.rsshub.app/routes/landiannews",
+        "source": [
+          "/archives/tag/:slug"
+        ],
+        "target": "/landiannews/tag/:slug"
+      }
+    ]
+  },
+  "landian.news": {
+    "_name": "蓝点网",
+    "www": [
+      {
+        "title": "分类",
+        "docs": "https://docs.rsshub.app/routes/landiannews",
+        "source": [
+          "/:slug"
+        ],
+        "target": "/landiannews/category/:slug"
+      },
+      {
+        "title": "首页",
+        "docs": "https://docs.rsshub.app/routes/landiannews",
+        "source": [
+          "/"
+        ],
+        "target": "/landiannews/"
+      },
+      {
+        "title": "标签",
+        "docs": "https://docs.rsshub.app/routes/landiannews",
+        "source": [
+          "/archives/tag/:slug"
+        ],
+        "target": "/landiannews/tag/:slug"
       }
     ]
   },
