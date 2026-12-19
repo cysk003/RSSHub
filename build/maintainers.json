@@ -3611,6 +3611,9 @@
   "/eurogamer/:category?": [
     "mcdp-adk"
   ],
+  "/europa/ercc/maps": [
+    "TonyRL"
+  ],
   "/europapress/:category?": [
     "nczitzk"
   ],

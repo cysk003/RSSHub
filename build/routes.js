@@ -50271,6 +50271,35 @@ export default {
     "url": "www.eurogamer.net",
     "lang": "en"
   },
+  "europa": {
+    "routes": {
+      "/ercc/maps": {
+        "path": "/ercc/maps",
+        "categories": [
+          "forecast"
+        ],
+        "example": "/europa/ercc/maps",
+        "radar": [
+          {
+            "source": [
+              "erccportal.jrc.ec.europa.eu/ECHO-Products/Maps"
+            ]
+          }
+        ],
+        "name": "ERCC Maps",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "erccportal.jrc.ec.europa.eu/ECHO-Products/Maps",
+        "location": "ercc-maps.ts",
+        "module": () => import('@/routes/europa/ercc-maps.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "European Union",
+    "url": "europa.eu",
+    "lang": "en"
+  },
   "europapress": {
     "routes": {
       "/:category?": {
@@ -136958,6 +136987,7 @@ export default {
         "parameters": {
           "id": "小说 id, 可在对应小说页 URL 中找到"
         },
+        "description": "订阅源和各章节使用作品页上的作者署名，支持通过通用参数 `filter_author` 按笔名筛选。",
         "features": {
           "requireConfig": false,
           "requirePuppeteer": false,
