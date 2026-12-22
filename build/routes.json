@@ -7636,6 +7636,54 @@
     "url": "www.agedm.io",
     "lang": "zh-CN"
   },
+  "agenceurope": {
+    "routes": {
+      "/bulletin/:lang?": {
+        "path": "/bulletin/:lang?",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/agenceurope/bulletin",
+        "parameters": {
+          "lang": {
+            "description": "Language, English by default",
+            "options": [
+              {
+                "value": "en",
+                "label": "English"
+              },
+              {
+                "value": "fr",
+                "label": "Français"
+              }
+            ],
+            "default": "en"
+          }
+        },
+        "name": "Europe Daily Bulletin",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "radar": [
+          {
+            "source": [
+              "agenceurope.eu/:lang/bulletin/recent/page/:page"
+            ],
+            "target": "/bulletin/:lang"
+          }
+        ],
+        "location": "bulletin.ts",
+        "module": "() => import('@/routes/agenceurope/bulletin.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Agence Europe",
+    "url": "agenceurope.eu",
+    "categories": [
+      "traditional-media"
+    ],
+    "lang": "en"
+  },
   "agirls": {
     "routes": {
       "/topic_list": {
@@ -21183,6 +21231,40 @@
     "name": "北京天文馆",
     "url": "www.bjp.org.cn",
     "lang": "zh-CN"
+  },
+  "bjqtm": {
+    "routes": {
+      "/exhibition/:type": {
+        "path": "/exhibition/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/bjqtm/exhibition/lszl",
+        "parameters": {
+          "type": "Exhibition type, supported values: jbcl（基本陈列）、ztzl（专题展览）、lszl（临时展览）、jlwz（交流外展）、szzt（数字展厅）、wszt（网上展厅）."
+        },
+        "radar": [
+          {
+            "source": [
+              "www.bjqtm.com/category/clzl/:type"
+            ],
+            "target": "/exhibition/:type"
+          }
+        ],
+        "name": "陈列展览",
+        "maintainers": [
+          "magazian"
+        ],
+        "location": "exhibition.tsx",
+        "module": "() => import('@/routes/bjqtm/exhibition.tsx')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Baoji Bronze Ware Museum",
+    "url": "www.bjqtm.com",
+    "zh": {
+      "name": "宝鸡青铜器博物院"
+    }
   },
   "bjsk": {
     "routes": {
