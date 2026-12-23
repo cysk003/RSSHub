@@ -24587,6 +24587,7 @@ export default {
           "TonyRL"
         ],
         "url": "weekly.caixin.com/",
+        "description": "默认仅输出每期周刊的目录。在 url 传入 `fulltext=true` 可额外输出周刊内的各篇文章；订阅用户可根据文档设置环境变量 `CAIXIN_COOKIE` 以解锁全文，否则仅包含文章的公开部分。",
         "location": "weekly.ts",
         "module": () => import('@/routes/caixin/weekly.ts')
       }
@@ -101101,7 +101102,7 @@ export default {
         "radar": [
           {
             "source": [
-              "matters.town/:uid"
+              "matters.icu/:uid"
             ],
             "target": "/author/:uid"
           }
@@ -101124,7 +101125,7 @@ export default {
         "radar": [
           {
             "source": [
-              "matters.town"
+              "matters.icu"
             ]
           }
         ],
@@ -101145,7 +101146,7 @@ export default {
         "radar": [
           {
             "source": [
-              "matters.town/tags/:tid"
+              "matters.icu/tags/:tid"
             ]
           }
         ],
@@ -101155,7 +101156,7 @@ export default {
     },
     "apiRoutes": {},
     "name": "Matters",
-    "url": "matters.town",
+    "url": "matters.icu",
     "categories": [
       "new-media"
     ],
