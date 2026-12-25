@@ -120,9 +120,9 @@ export async function handler(ctx) {
                 }
 
                 item.title = content('h1').first().text();
-                item.author = content('.author').text();
+                item.author = content('meta[name="author"]').attr('content');
                 item.pubDate = pubDate;
-                item.description = renderDescription(content('.article-featured-image, figure:has(> .rounded-featured-media)').html(), content('.wysiwyg').html() || content('.article__subhead').first().toString());
+                item.description = renderDescription(content('.article-featured-image, figure:has(> .rounded-featured-media)').html(), content('.wysiwyg').html() || content('.article__subhead').toString());
 
                 return item;
             })
