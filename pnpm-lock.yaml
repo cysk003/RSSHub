@@ -338,8 +338,8 @@ importers:
         specifier: 2.2.3
         version: 2.2.3
       lru-cache:
-        specifier: 11.6.4
-        version: 11.6.4
+        specifier: 11.6.6
+        version: 11.6.6
       lz-string:
         specifier: 1.5.0
         version: 1.5.0
@@ -380,8 +380,8 @@ importers:
         specifier: 1.66.1
         version: 1.66.1
       postal-mime:
-        specifier: 4.2.1
-        version: 4.2.1
+        specifier: 4.2.2
+        version: 4.2.2
       query-string:
         specifier: 10.0.1
         version: 10.0.1
@@ -4591,8 +4591,8 @@ packages:
     resolution: {integrity: sha512-ozCC6gdQ+glXOQsveKD0YsDy8DSQFjDTz4zyzEHNV5+JP5D62LmfDZ6o1cycFx9ouG940M5dE8C8CTewdj2YWQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  lru-cache@11.6.4:
-    resolution: {integrity: sha512-DGhmmNO2DWLt3F78HM4TyqPfT3sFdQMOwqKvDRqdLfBPBnPeyGrXi+haxlZqTEKiyHO0RPNnlJVs5DrqvTAg+w==}
+  lru-cache@11.6.6:
+    resolution: {integrity: sha512-Heyr7jU6mBSH7OHibrSrq9YqnGbWmIoYpJgGwhht+5bKBRHK1yPNf/OFk+1MnWTewID1IoALBqctcte5zvu/Kw==}
     engines: {node: 20 || >=22}
 
   lru-queue@0.1.0:
@@ -5148,8 +5148,8 @@ packages:
     resolution: {integrity: sha512-Nc3IT5yHzflTfbjgqWcCPpo7DaKy4FnpB0l/zCAW0Tc7jxAiuqSxHasntB3D7887LSrA93kDJ9IXovxJYxyLCA==}
     engines: {node: '>=4'}
 
-  postal-mime@4.2.1:
-    resolution: {integrity: sha512-uFQnu6TPJe5IGzj3ZIjzAYCk7qnVYM3KFvo0JpRFftJKtxJcUSMgTaWsIXDakTKfN71fUULhjNNVbNonim5f0Q==}
+  postal-mime@4.2.2:
+    resolution: {integrity: sha512-sCGoR/4AOZQKUJf3XUr90CHPFTPsYx4o7r5drFamOR4nBa5aQ63nKUexvJbdArVxCSK9ingGs9rQnUlMHdRBdA==}
     engines: {node: '>=20'}
 
   postcss@8.5.35:
@@ -9215,7 +9215,7 @@ snapshots:
       decimal.js: 10.6.0
       html-encoding-sniffer: 7.0.0(@noble/hashes@2.5.0)
       is-potential-custom-element-name: 1.0.1
-      lru-cache: 11.6.4
+      lru-cache: 11.6.6
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
@@ -9403,7 +9403,7 @@ snapshots:
 
   lowercase-keys@3.0.0: {}
 
-  lru-cache@11.6.4: {}
+  lru-cache@11.6.6: {}
 
   lru-queue@0.1.0:
     dependencies:
@@ -10189,12 +10189,12 @@ snapshots:
 
   path-scurry@2.0.2:
     dependencies:
-      lru-cache: 11.6.4
+      lru-cache: 11.6.6
       minipass: 7.1.3
 
   path-scurry@3.0.3:
     dependencies:
-      lru-cache: 11.6.4
+      lru-cache: 11.6.6
       minipass: 7.1.3
 
   path-to-regexp@6.3.0: {}
@@ -10229,7 +10229,7 @@ snapshots:
 
   pluralize@8.0.0: {}
 
-  postal-mime@4.2.1: {}
+  postal-mime@4.2.2: {}
 
   postcss@8.5.35:
     dependencies:
