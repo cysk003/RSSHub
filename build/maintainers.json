@@ -3281,6 +3281,9 @@
     "junfengP",
     "nczitzk"
   ],
+  "/e-gov/public-comment/:mode?/:routeParams?": [
+    "Misaka13514"
+  ],
   "/e-hentai/category/:category?/:needTorrents?/:needImages?": [
     "nczitzk"
   ],
@@ -7633,6 +7636,9 @@
   ],
   "/mohw/clarification": [
     "nczitzk"
+  ],
+  "/moj/isa/news/:category?": [
+    "Misaka13514"
   ],
   "/monotype/article": [
     "nczitzk"
@@ -12112,6 +12118,9 @@
   ],
   "/wmc-bj/publish/:category{.+}?": [
     "nczitzk"
+  ],
+  "/wmolc/gscu": [
+    "zishuQ"
   ],
   "/wmpvp/news/:type": [
     "tssujt"

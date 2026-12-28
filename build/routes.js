@@ -46206,6 +46206,51 @@ export default {
     "url": "www.dydytt.net",
     "lang": "zh-CN"
   },
+  "e-gov": {
+    "routes": {
+      "/public-comment/:mode?/:routeParams?": {
+        "path": "/public-comment/:mode?/:routeParams?",
+        "categories": [
+          "government"
+        ],
+        "example": "/e-gov/public-comment/0/husho=0000000570",
+        "parameters": {
+          "mode": "Listing mode: `0` for 意見募集案件 (default), `1` for 結果公示案件, `2` for 過去案件.",
+          "routeParams": "Optional search parameters as a URL query string: `husho` (府省/所管省庁 code), `bunya` (分野/カテゴリー code), `keyword` (キーワード), and `keywordOr` (`0` for AND [default], `1` for OR). Codes can be found in the search dropdowns on the list page."
+        },
+        "description": "Filter via the upstream search form using `routeParams`:\n\n- Example: `/e-gov/public-comment/0/husho=0000000570` (出入国在留管理庁)\n- Example: `/e-gov/public-comment/0/keyword=空港` (keyword search across all ministries)\n- Example: `/e-gov/public-comment/1` (結果公示案件)\n- Example: `/e-gov/public-comment/0/husho=0000000016&bunya=0000000001` (総務省 & IT 社会化推進)",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "public-comment.e-gov.go.jp/pcm/list",
+              "public-comment.e-gov.go.jp/servlet/Public",
+              "public-comment.e-gov.go.jp/"
+            ],
+            "target": "/public-comment"
+          }
+        ],
+        "name": "パブリック・コメント",
+        "maintainers": [
+          "Misaka13514"
+        ],
+        "url": "public-comment.e-gov.go.jp/pcm/list",
+        "location": "public-comment.ts",
+        "module": () => import('@/routes/e-gov/public-comment.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "e-Gov",
+    "url": "www.e-gov.go.jp",
+    "lang": "ja"
+  },
   "e-hentai": {
     "routes": {
       "/category/:category?/:needTorrents?/:needImages?": {
@@ -106390,6 +106435,78 @@ export default {
     "name": "台灣衛生福利部",
     "url": "mohw.gov.tw",
     "lang": "zh-TW"
+  },
+  "moj": {
+    "routes": {
+      "/isa/news/:category?": {
+        "path": "/isa/news/:category?",
+        "categories": [
+          "government"
+        ],
+        "example": "/moj/isa/news",
+        "parameters": {
+          "category": {
+            "description": "Category",
+            "default": "all",
+            "options": [
+              {
+                "value": "all",
+                "label": "更新情報（すべて）"
+              },
+              {
+                "value": "procedures",
+                "label": "制度・手続案内"
+              },
+              {
+                "value": "support",
+                "label": "在留支援"
+              },
+              {
+                "value": "press",
+                "label": "報道・公表資料"
+              },
+              {
+                "value": "supply",
+                "label": "調達・採用情報"
+              },
+              {
+                "value": "other",
+                "label": "その他"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.moj.go.jp/isa/publications/newslist/index.html",
+              "www.moj.go.jp/isa/publications/newslist/",
+              "www.moj.go.jp/isa/"
+            ],
+            "target": "/isa/news"
+          }
+        ],
+        "name": "出入国在留管理庁 更新情報",
+        "maintainers": [
+          "Misaka13514"
+        ],
+        "url": "www.moj.go.jp/isa/publications/newslist/index.html",
+        "location": "isa/news.ts",
+        "module": () => import('@/routes/moj/isa/news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Ministry of Justice 法務省",
+    "url": "www.moj.go.jp",
+    "lang": "ja"
   },
   "monotype": {
     "routes": {
@@ -167122,6 +167239,35 @@ export default {
     "apiRoutes": {},
     "name": "World Meteorological Centre Beijing",
     "url": "wmc-bj.net",
+    "lang": "en"
+  },
+  "wmolc": {
+    "routes": {
+      "/gscu": {
+        "path": "/gscu",
+        "name": "Global Seasonal Climate Update",
+        "categories": [
+          "forecast"
+        ],
+        "example": "/wmolc/gscu",
+        "maintainers": [
+          "zishuQ"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.wmolc.org/gscuBoard/list"
+            ],
+            "target": "/gscu"
+          }
+        ],
+        "location": "gscu.ts",
+        "module": () => import('@/routes/wmolc/gscu.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "WMO Lead Centre for Long-Range Forecast Multi-Model Ensemble",
+    "url": "www.wmolc.org",
     "lang": "en"
   },
   "wmpvp": {
