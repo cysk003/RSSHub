@@ -34969,6 +34969,114 @@
     "description": "",
     "lang": "en"
   },
+  "costco": {
+    "routes": {
+      "/cn/exhibition/:status?": {
+        "path": "/cn/exhibition/:status?",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/costco/cn/exhibition",
+        "parameters": {
+          "status": {
+            "description": "活动状态",
+            "options": [
+              {
+                "value": "ing",
+                "label": "活动中"
+              },
+              {
+                "value": "notStarted",
+                "label": "即将开始"
+              }
+            ],
+            "default": "ing"
+          }
+        },
+        "radar": [
+          {
+            "source": [
+              "www.costco.com.cn/"
+            ]
+          }
+        ],
+        "name": "商品特展",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "www.costco.com.cn/#/product/exhibition",
+        "location": "exhibition.ts",
+        "module": "() => import('@/routes/costco/exhibition.ts')"
+      },
+      "/cn/promotion/:status?": {
+        "path": "/cn/promotion/:status?",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/costco/cn/promotion",
+        "parameters": {
+          "status": {
+            "description": "优惠状态",
+            "options": [
+              {
+                "value": "ing",
+                "label": "活动中"
+              },
+              {
+                "value": "notStarted",
+                "label": "即将开始"
+              }
+            ],
+            "default": "ing"
+          }
+        },
+        "radar": [
+          {
+            "source": [
+              "www.costco.com.cn/"
+            ]
+          }
+        ],
+        "name": "优惠商品",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "www.costco.com.cn/#/product/promotion",
+        "location": "promotion.ts",
+        "module": "() => import('@/routes/costco/promotion.ts')"
+      },
+      "/cn/story": {
+        "path": "/cn/story",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/costco/cn/story",
+        "radar": [
+          {
+            "source": [
+              "www.costco.com.cn/"
+            ]
+          }
+        ],
+        "name": "品牌故事",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "www.costco.com.cn/#/company/story/list",
+        "location": "story.ts",
+        "module": "() => import('@/routes/costco/story.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Costco",
+    "url": "costco.com",
+    "categories": [
+      "shopping"
+    ],
+    "zh": {
+      "name": "开市客"
+    }
+  },
   "counter-strike": {
     "routes": {
       "/news/:category?/:language?": {
@@ -68642,6 +68750,197 @@
     "apiRoutes": {},
     "name": "四川省人民政府",
     "url": "www.sc.gov.cn",
+    "categories": [
+      "government"
+    ],
+    "lang": "zh-CN"
+  },
+  "gov/spc": {
+    "routes": {
+      "/:channel/:category": {
+        "path": "/:channel/:category",
+        "categories": [
+          "government"
+        ],
+        "example": "/gov/spc/zixun/104",
+        "parameters": {
+          "channel": "官网栏目网址中 gengduo 前的频道名，如 shenpan",
+          "category": "gengduo 后的栏目数字 ID，如 77。也支持官网文件名，如 77.html 或 77_2.html"
+        },
+        "name": "通用栏目",
+        "maintainers": [
+          "zhangsan-xyz"
+        ],
+        "features": {
+          "requirePuppeteer": false,
+          "supportRadar": true
+        },
+        "description": "适用于官网路径为 `/:channel/gengduo/:category.html` 的文章列表。建议用数字 ID 订阅。即使从分页页面通过 Radar 订阅，也只读取栏目第一页，每篇文章对应一条订阅记录。\n\n| 栏目示例                                                                 | 路由                  |\n| :----------------------------------------------------------------------- | :-------------------- |\n| [司法解释](https://www.court.gov.cn/fabu/gengduo/16.html)                | `/gov/spc/fabu/16`    |\n| [指导案例](https://www.court.gov.cn/shenpan/gengduo/77.html)             | `/gov/spc/shenpan/77` |\n| [第一巡回法庭工作动态](https://www.court.gov.cn/xunhui1/gengduo/82.html) | `/gov/spc/xunhui1/82` |\n| [典型案例发布](https://www.court.gov.cn/zixun/gengduo/104.html)          | `/gov/spc/zixun/104`  |",
+        "radar": [
+          {
+            "source": [
+              "www.court.gov.cn/:channel/gengduo/:category"
+            ],
+            "target": "/:channel/:category"
+          }
+        ],
+        "location": "index.ts",
+        "module": "() => import('@/routes/gov/spc/index.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "最高人民法院",
+    "url": "www.court.gov.cn",
+    "categories": [
+      "government"
+    ],
+    "lang": "zh-CN"
+  },
+  "gov/spp": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "government"
+        ],
+        "example": "/gov/spp",
+        "name": "栏目合集",
+        "maintainers": [
+          "zhangsan-xyz"
+        ],
+        "features": {
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportRadar": true
+        },
+        "radar": [
+          {
+            "source": [
+              "www.spp.gov.cn/"
+            ]
+          }
+        ],
+        "description": "汇总典型案例、指导性案例、最高检新闻、网上发布厅、地方动态、通知公告、法律规章、权威发布、图片和新闻发布会的首页内容。相同链接只保留一条，标题取最先列出的栏目，合并栏目标签。不同锚点分别保留。默认取各栏目合并后最新的 30 篇文章，另附新闻发布会，可用 `?limit=` 调整。只需要单个栏目时，请使用对应的单栏目路由。",
+        "location": "all.ts",
+        "module": "() => import('@/routes/gov/spp/all.ts')"
+      },
+      "/:category": {
+        "path": "/:category",
+        "categories": [
+          "government"
+        ],
+        "example": "/gov/spp/zgjdxal",
+        "parameters": {
+          "category": "官网 /spp/ 与 /index.shtml 之间的单级栏目代码，如 gjybs"
+        },
+        "name": "通用栏目",
+        "maintainers": [
+          "zhangsan-xyz"
+        ],
+        "features": {
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportRadar": true
+        },
+        "description": "适用于官网 `/spp/:category/index.shtml` 下的文章和图片列表。只读取首页，按年份分组时只取当前选中的年份。每篇文章对应一条订阅记录，同一批次中的案例不拆分。不适用于专题、外站链接或多级栏目。\n\n网上发布厅的多页稿件按原链接中的数字锚点（如 `#2`）提取指定页。无锚点时显示第一页正文，末尾附其余各页的链接。`#allContent` 保留全部稿件。\n\n| 栏目 | 路由 |\n| --- | --- |\n| [典型案例](https://www.spp.gov.cn/spp/zgjdxal/index.shtml) | `/gov/spp/zgjdxal` |\n| [指导性案例](https://www.spp.gov.cn/spp/jczdal/index.shtml) | `/gov/spp/jczdal` |\n| [最高检新闻](https://www.spp.gov.cn/spp/gjybs/index.shtml) | `/gov/spp/gjybs` |\n| [网上发布厅](https://www.spp.gov.cn/spp/wsfbt/index.shtml) | `/gov/spp/wsfbt` |\n| [地方动态](https://www.spp.gov.cn/spp/dfjcdt/index.shtml) | `/gov/spp/dfjcdt` |\n| [通知公告](https://www.spp.gov.cn/spp/tzgg1/index.shtml) | `/gov/spp/tzgg1` |\n| [法律规章](https://www.spp.gov.cn/spp/flfg/index.shtml) | `/gov/spp/flfg` |\n| [权威发布](https://www.spp.gov.cn/spp/qwfb/index.shtml) | `/gov/spp/qwfb` |\n| [图片](https://www.spp.gov.cn/spp/tpxw/index.shtml) | `/gov/spp/tpxw` |",
+        "radar": [
+          {
+            "title": "典型案例",
+            "source": [
+              "www.spp.gov.cn/spp/zgjdxal/index.shtml"
+            ],
+            "target": "/zgjdxal"
+          },
+          {
+            "title": "指导性案例",
+            "source": [
+              "www.spp.gov.cn/spp/jczdal/index.shtml"
+            ],
+            "target": "/jczdal"
+          },
+          {
+            "title": "最高检新闻",
+            "source": [
+              "www.spp.gov.cn/spp/gjybs/index.shtml"
+            ],
+            "target": "/gjybs"
+          },
+          {
+            "title": "网上发布厅",
+            "source": [
+              "www.spp.gov.cn/spp/wsfbt/index.shtml"
+            ],
+            "target": "/wsfbt"
+          },
+          {
+            "title": "地方动态",
+            "source": [
+              "www.spp.gov.cn/spp/dfjcdt/index.shtml"
+            ],
+            "target": "/dfjcdt"
+          },
+          {
+            "title": "通知公告",
+            "source": [
+              "www.spp.gov.cn/spp/tzgg1/index.shtml"
+            ],
+            "target": "/tzgg1"
+          },
+          {
+            "title": "法律规章",
+            "source": [
+              "www.spp.gov.cn/spp/flfg/index.shtml"
+            ],
+            "target": "/flfg"
+          },
+          {
+            "title": "权威发布",
+            "source": [
+              "www.spp.gov.cn/spp/qwfb/index.shtml"
+            ],
+            "target": "/qwfb"
+          },
+          {
+            "title": "图片",
+            "source": [
+              "www.spp.gov.cn/spp/tpxw/index.shtml"
+            ],
+            "target": "/tpxw"
+          }
+        ],
+        "location": "index.tsx",
+        "module": "() => import('@/routes/gov/spp/index.tsx')"
+      },
+      "/xwfbh": {
+        "path": "/xwfbh",
+        "categories": [
+          "government"
+        ],
+        "example": "/gov/spp/xwfbh",
+        "name": "新闻发布会",
+        "maintainers": [
+          "zhangsan-xyz"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.spp.gov.cn/spp/xwfbh/index.shtml"
+            ]
+          }
+        ],
+        "features": {
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportRadar": true
+        },
+        "description": "订阅[新闻发布会](https://www.spp.gov.cn/spp/xwfbh/index.shtml)首页，每场一条，包含发布会介绍和按发言先后排列的文字实录。订阅网上发布厅的单篇稿件请使用 `/gov/spp/wsfbt`。",
+        "location": "xwfbh.ts",
+        "module": "() => import('@/routes/gov/spp/xwfbh.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "最高人民检察院",
+    "url": "www.spp.gov.cn",
     "categories": [
       "government"
     ],
@@ -170103,24 +170402,330 @@
           "supportPodcast": false,
           "supportScihub": false
         },
-        "radar": [
-          {
-            "source": [
-              "soe.xmu.edu.cn/kxyj/kydt.htm"
-            ]
-          }
-        ],
         "name": "科研动态",
         "maintainers": [
           "linsenwang"
         ],
         "location": "kydt.ts",
         "module": "() => import('@/routes/xmu/kydt.ts')"
+      },
+      "/soe/:path{.+}": {
+        "path": "/soe/:path{.+}",
+        "categories": [
+          "university"
+        ],
+        "example": "/xmu/soe/rcpy/xshbs1/cgzs",
+        "name": "经济学院",
+        "maintainers": [
+          "linsenwang"
+        ],
+        "parameters": {
+          "path": "栏目路径，保留官网目录层级并去掉 .htm 后缀，具体见下表"
+        },
+        "radar": [
+          {
+            "title": "经济学院 · 党建思政工作动态",
+            "source": [
+              "soe.xmu.edu.cn/djsz/gzdt.htm"
+            ],
+            "target": "/soe/djsz/gzdt"
+          },
+          {
+            "title": "经济学院 · 理论学习",
+            "source": [
+              "soe.xmu.edu.cn/djsz/llxx.htm"
+            ],
+            "target": "/soe/djsz/llxx"
+          },
+          {
+            "title": "经济学院 · 思政工作",
+            "source": [
+              "soe.xmu.edu.cn/djsz/szg.htm"
+            ],
+            "target": "/soe/djsz/szg"
+          },
+          {
+            "title": "经济学院 · 支部风采",
+            "source": [
+              "soe.xmu.edu.cn/djsz/zbfc.htm"
+            ],
+            "target": "/soe/djsz/zbfc"
+          },
+          {
+            "title": "经济学院 · 交换项目",
+            "source": [
+              "soe.xmu.edu.cn/jwjl1/jhx.htm"
+            ],
+            "target": "/soe/jwjl1/jhx"
+          },
+          {
+            "title": "经济学院 · 交流动态",
+            "source": [
+              "soe.xmu.edu.cn/jwjl1/jldt.htm"
+            ],
+            "target": "/soe/jwjl1/jldt"
+          },
+          {
+            "title": "经济学院 · 工作论文",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/gzlw.htm"
+            ],
+            "target": "/soe/kxyj/gzlw"
+          },
+          {
+            "title": "经济学院 · 科研动态",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/kydt.htm"
+            ],
+            "target": "/soe/kxyj/kydt"
+          },
+          {
+            "title": "经济学院 · 论文发表",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/lwfb.htm"
+            ],
+            "target": "/soe/kxyj/lwfb"
+          },
+          {
+            "title": "经济学院 · 学术会议",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/xshy/xshy.htm"
+            ],
+            "target": "/soe/kxyj/xshy/xshy"
+          },
+          {
+            "title": "经济学院 · 学术讲座",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/xsjz/xsjz.htm"
+            ],
+            "target": "/soe/kxyj/xsjz/xsjz"
+          },
+          {
+            "title": "经济学院 · 学术日历",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/xsrl.htm"
+            ],
+            "target": "/soe/kxyj/xsrl"
+          },
+          {
+            "title": "经济学院 · 科研下载专区",
+            "source": [
+              "soe.xmu.edu.cn/kxyj/xzzq.htm"
+            ],
+            "target": "/soe/kxyj/xzzq"
+          },
+          {
+            "title": "经济学院 · 本科教务信息",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/bk1/jwxx.htm"
+            ],
+            "target": "/soe/rcpy/bk1/jwxx"
+          },
+          {
+            "title": "经济学院 · 本科学生风采",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/bk1/xsfc.htm"
+            ],
+            "target": "/soe/rcpy/bk1/xsfc"
+          },
+          {
+            "title": "经济学院 · 学术硕博成果展示",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/xshbs1/cgzs.htm"
+            ],
+            "target": "/soe/rcpy/xshbs1/cgzs"
+          },
+          {
+            "title": "经济学院 · 精品课程",
+            "source": [
+              "netcourse.xmu.edu.cn/"
+            ],
+            "target": "/soe/rcpy/xshbs1/jpkc"
+          },
+          {
+            "title": "经济学院 · 学术硕博境外合作",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/xshbs1/jwhz.htm"
+            ],
+            "target": "/soe/rcpy/xshbs1/jwhz"
+          },
+          {
+            "title": "经济学院 · 学术硕博教务信息",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/xshbs1/jwxx.htm"
+            ],
+            "target": "/soe/rcpy/xshbs1/jwxx"
+          },
+          {
+            "title": "经济学院 · 学术硕博招生信息",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/xshbs1/zsxx.htm"
+            ],
+            "target": "/soe/rcpy/xshbs1/zsxx"
+          },
+          {
+            "title": "经济学院 · 专业硕士教务信息",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/zs2/jwxx.htm"
+            ],
+            "target": "/soe/rcpy/zs2/jwxx"
+          },
+          {
+            "title": "经济学院 · 非全日制专业硕士招生信息",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/zs2/zsxx1/fqrz.htm"
+            ],
+            "target": "/soe/rcpy/zs2/zsxx1/fqrz"
+          },
+          {
+            "title": "经济学院 · 全日制专业硕士招生信息",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/zs2/zsxx1/qrz.htm"
+            ],
+            "target": "/soe/rcpy/zs2/zsxx1/qrz"
+          },
+          {
+            "title": "经济学院 · 中小学生冬夏令营",
+            "source": [
+              "soe.xmu.edu.cn/rcpy/zxxsdxly.htm"
+            ],
+            "target": "/soe/rcpy/zxxsdxly"
+          },
+          {
+            "title": "经济学院 · 人物故事 · 老师",
+            "source": [
+              "soe.xmu.edu.cn/rwgs/ls.htm"
+            ],
+            "target": "/soe/rwgs/ls"
+          },
+          {
+            "title": "经济学院 · 人物故事 · 学生",
+            "source": [
+              "soe.xmu.edu.cn/rwgs/xs.htm"
+            ],
+            "target": "/soe/rwgs/xs"
+          },
+          {
+            "title": "经济学院 · 人才培训",
+            "source": [
+              "soe.xmu.edu.cn/shfw1/rcpx.htm"
+            ],
+            "target": "/soe/shfw1/rcpx"
+          },
+          {
+            "title": "经济学院 · 社会调研",
+            "source": [
+              "soe.xmu.edu.cn/shfw1/shdy.htm"
+            ],
+            "target": "/soe/shfw1/shdy"
+          },
+          {
+            "title": "经济学院 · 智库成果",
+            "source": [
+              "soe.xmu.edu.cn/shfw1/zkcg.htm"
+            ],
+            "target": "/soe/shfw1/zkcg"
+          },
+          {
+            "title": "经济学院 · 教师招聘",
+            "source": [
+              "soe.xmu.edu.cn/szdw1_jszp.jsp"
+            ],
+            "target": "/soe/szdw1/jszp"
+          },
+          {
+            "title": "经济学院 · 精彩瞬间",
+            "source": [
+              "soe.xmu.edu.cn/xsgz/jcsj.htm"
+            ],
+            "target": "/soe/xsgz/jcsj"
+          },
+          {
+            "title": "经济学院 · 科创学术",
+            "source": [
+              "soe.xmu.edu.cn/xsgz/kcxs.htm"
+            ],
+            "target": "/soe/xsgz/kcxs"
+          },
+          {
+            "title": "经济学院 · 评奖评优",
+            "source": [
+              "soe.xmu.edu.cn/xsgz/pjpy.htm"
+            ],
+            "target": "/soe/xsgz/pjpy"
+          },
+          {
+            "title": "经济学院 · 社会实践",
+            "source": [
+              "soe.xmu.edu.cn/xsgz/shsj.htm"
+            ],
+            "target": "/soe/xsgz/shsj"
+          },
+          {
+            "title": "经济学院 · 学生工作通知公告",
+            "source": [
+              "soe.xmu.edu.cn/xsgz/tzgg.htm"
+            ],
+            "target": "/soe/xsgz/tzgg"
+          },
+          {
+            "title": "经济学院 · 学生动态",
+            "source": [
+              "soe.xmu.edu.cn/xsgz/xsdt.htm"
+            ],
+            "target": "/soe/xsgz/xsdt"
+          },
+          {
+            "title": "经济学院 · 媒体经院",
+            "source": [
+              "soe.xmu.edu.cn/xwzx/mtjy.htm"
+            ],
+            "target": "/soe/xwzx/mtjy"
+          },
+          {
+            "title": "经济学院 · 学院通知公告",
+            "source": [
+              "soe.xmu.edu.cn/xwzx/tzgg.htm"
+            ],
+            "target": "/soe/xwzx/tzgg"
+          },
+          {
+            "title": "经济学院 · 学院新闻",
+            "source": [
+              "soe.xmu.edu.cn/xwzx/xyxw.htm"
+            ],
+            "target": "/soe/xwzx/xyxw"
+          },
+          {
+            "title": "经济学院 · 回馈母院",
+            "source": [
+              "soe.xmu.edu.cn/yyzj/hkmy.htm"
+            ],
+            "target": "/soe/yyzj/hkmy"
+          },
+          {
+            "title": "经济学院 · 院友故事",
+            "source": [
+              "soe.xmu.edu.cn/yyzj/yygs.htm"
+            ],
+            "target": "/soe/yyzj/yygs"
+          },
+          {
+            "title": "经济学院 · 院友活动",
+            "source": [
+              "soe.xmu.edu.cn/yyzj/yyhd.htm"
+            ],
+            "target": "/soe/yyzj/yyhd"
+          }
+        ],
+        "description": "学术日历汇总学术讲座和学术会议，按通知发布时间排序。境外合作为单篇项目介绍，交流通知可订阅交换项目和交流动态。微信等站外文章保留原文链接。\n\n| 栏目 | 订阅路径 |\n| --- | --- |\n| [党建思政工作动态](https://soe.xmu.edu.cn/djsz/gzdt.htm) | /xmu/soe/djsz/gzdt |\n| [理论学习](https://soe.xmu.edu.cn/djsz/llxx.htm) | /xmu/soe/djsz/llxx |\n| [思政工作](https://soe.xmu.edu.cn/djsz/szg.htm) | /xmu/soe/djsz/szg |\n| [支部风采](https://soe.xmu.edu.cn/djsz/zbfc.htm) | /xmu/soe/djsz/zbfc |\n| [交换项目](https://soe.xmu.edu.cn/jwjl1/jhx.htm) | /xmu/soe/jwjl1/jhx |\n| [交流动态](https://soe.xmu.edu.cn/jwjl1/jldt.htm) | /xmu/soe/jwjl1/jldt |\n| [工作论文](https://soe.xmu.edu.cn/kxyj/gzlw.htm) | /xmu/soe/kxyj/gzlw |\n| [科研动态](https://soe.xmu.edu.cn/kxyj/kydt.htm) | /xmu/soe/kxyj/kydt |\n| [论文发表](https://soe.xmu.edu.cn/kxyj/lwfb.htm) | /xmu/soe/kxyj/lwfb |\n| [学术会议](https://soe.xmu.edu.cn/kxyj/xshy/xshy.htm) | /xmu/soe/kxyj/xshy/xshy |\n| [学术讲座](https://soe.xmu.edu.cn/kxyj/xsjz/xsjz.htm) | /xmu/soe/kxyj/xsjz/xsjz |\n| [学术日历](https://soe.xmu.edu.cn/kxyj/xsrl.htm) | /xmu/soe/kxyj/xsrl |\n| [科研下载专区](https://soe.xmu.edu.cn/kxyj/xzzq.htm) | /xmu/soe/kxyj/xzzq |\n| [本科教务信息](https://soe.xmu.edu.cn/rcpy/bk1/jwxx.htm) | /xmu/soe/rcpy/bk1/jwxx |\n| [本科学生风采](https://soe.xmu.edu.cn/rcpy/bk1/xsfc.htm) | /xmu/soe/rcpy/bk1/xsfc |\n| [学术硕博成果展示](https://soe.xmu.edu.cn/rcpy/xshbs1/cgzs.htm) | /xmu/soe/rcpy/xshbs1/cgzs |\n| [精品课程](https://netcourse.xmu.edu.cn/) | /xmu/soe/rcpy/xshbs1/jpkc |\n| [学术硕博境外合作](https://soe.xmu.edu.cn/rcpy/xshbs1/jwhz.htm) | /xmu/soe/rcpy/xshbs1/jwhz |\n| [学术硕博教务信息](https://soe.xmu.edu.cn/rcpy/xshbs1/jwxx.htm) | /xmu/soe/rcpy/xshbs1/jwxx |\n| [学术硕博招生信息](https://soe.xmu.edu.cn/rcpy/xshbs1/zsxx.htm) | /xmu/soe/rcpy/xshbs1/zsxx |\n| [专业硕士教务信息](https://soe.xmu.edu.cn/rcpy/zs2/jwxx.htm) | /xmu/soe/rcpy/zs2/jwxx |\n| [非全日制专业硕士招生信息](https://soe.xmu.edu.cn/rcpy/zs2/zsxx1/fqrz.htm) | /xmu/soe/rcpy/zs2/zsxx1/fqrz |\n| [全日制专业硕士招生信息](https://soe.xmu.edu.cn/rcpy/zs2/zsxx1/qrz.htm) | /xmu/soe/rcpy/zs2/zsxx1/qrz |\n| [中小学生冬夏令营](https://soe.xmu.edu.cn/rcpy/zxxsdxly.htm) | /xmu/soe/rcpy/zxxsdxly |\n| [人物故事 · 老师](https://soe.xmu.edu.cn/rwgs/ls.htm) | /xmu/soe/rwgs/ls |\n| [人物故事 · 学生](https://soe.xmu.edu.cn/rwgs/xs.htm) | /xmu/soe/rwgs/xs |\n| [人才培训](https://soe.xmu.edu.cn/shfw1/rcpx.htm) | /xmu/soe/shfw1/rcpx |\n| [社会调研](https://soe.xmu.edu.cn/shfw1/shdy.htm) | /xmu/soe/shfw1/shdy |\n| [智库成果](https://soe.xmu.edu.cn/shfw1/zkcg.htm) | /xmu/soe/shfw1/zkcg |\n| [教师招聘](https://soe.xmu.edu.cn/szdw1_jszp.jsp?urltype=tree.TreeTempUrl&wbtreeid=6591) | /xmu/soe/szdw1/jszp |\n| [精彩瞬间](https://soe.xmu.edu.cn/xsgz/jcsj.htm) | /xmu/soe/xsgz/jcsj |\n| [科创学术](https://soe.xmu.edu.cn/xsgz/kcxs.htm) | /xmu/soe/xsgz/kcxs |\n| [评奖评优](https://soe.xmu.edu.cn/xsgz/pjpy.htm) | /xmu/soe/xsgz/pjpy |\n| [社会实践](https://soe.xmu.edu.cn/xsgz/shsj.htm) | /xmu/soe/xsgz/shsj |\n| [学生工作通知公告](https://soe.xmu.edu.cn/xsgz/tzgg.htm) | /xmu/soe/xsgz/tzgg |\n| [学生动态](https://soe.xmu.edu.cn/xsgz/xsdt.htm) | /xmu/soe/xsgz/xsdt |\n| [媒体经院](https://soe.xmu.edu.cn/xwzx/mtjy.htm) | /xmu/soe/xwzx/mtjy |\n| [学院通知公告](https://soe.xmu.edu.cn/xwzx/tzgg.htm) | /xmu/soe/xwzx/tzgg |\n| [学院新闻](https://soe.xmu.edu.cn/xwzx/xyxw.htm) | /xmu/soe/xwzx/xyxw |\n| [回馈母院](https://soe.xmu.edu.cn/yyzj/hkmy.htm) | /xmu/soe/yyzj/hkmy |\n| [院友故事](https://soe.xmu.edu.cn/yyzj/yygs.htm) | /xmu/soe/yyzj/yygs |\n| [院友活动](https://soe.xmu.edu.cn/yyzj/yyhd.htm) | /xmu/soe/yyzj/yyhd |",
+        "location": "soe.ts",
+        "module": "() => import('@/routes/xmu/soe.ts')"
       }
     },
     "apiRoutes": {},
     "name": "Xiamen University",
-    "url": "soe.xmu.edu.cn",
+    "url": "www.xmu.edu.cn",
     "zh": {
       "name": "厦门大学"
     }
