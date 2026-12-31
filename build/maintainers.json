@@ -4047,6 +4047,12 @@
     "occupy5",
     "dousha"
   ],
+  "/fxbwg/zl/:type": [
+    "magazian"
+  ],
+  "/fxbwg/zx": [
+    "magazian"
+  ],
   "/fxiaoke/crm/:type": [
     "akynazh"
   ],
@@ -8029,6 +8035,9 @@
     "MegrezZhu",
     "hoilc",
     "pseudoyu"
+  ],
+  "/nhk/bunken/kotoba": [
+    "jacksmith3888"
   ],
   "/nhk/news_web_easy": [
     "Andiedie"
