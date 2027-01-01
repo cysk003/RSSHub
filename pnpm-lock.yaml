@@ -227,8 +227,8 @@ importers:
         specifier: 2.2.0
         version: 2.2.0(hono@5.0.6)
       '@hono/zod-openapi':
-        specifier: 1.7.1
-        version: 1.7.1(hono@5.0.6)(zod@4.6.7)
+        specifier: 1.7.2
+        version: 1.7.2(hono@5.0.6)(zod@4.6.7)
       '@jocmp/mercury-parser':
         specifier: 3.1.2
         version: 3.1.2(supports-color@10.2.2)
@@ -314,14 +314,14 @@ importers:
         specifier: 9.0.0
         version: 9.0.0(tough-cookie@6.1.1)(undici@8.14.1)
       https-proxy-agent:
-        specifier: 9.1.1
-        version: 9.1.1(supports-color@10.2.2)
+        specifier: 9.1.2
+        version: 9.1.2(supports-color@10.2.2)
       iconv-lite:
         specifier: 0.7.3
         version: 0.7.3
       imapflow:
-        specifier: 2.15.2
-        version: 2.15.2
+        specifier: 2.15.3
+        version: 2.15.3
       ioredis:
         specifier: 6.2.0
         version: 6.2.0(supports-color@10.2.2)
@@ -374,8 +374,8 @@ importers:
         specifier: 7.1.2
         version: 7.1.2
       pac-proxy-agent:
-        specifier: 9.1.2
-        version: 9.1.2(supports-color@10.2.2)
+        specifier: 9.1.4
+        version: 9.1.4(supports-color@10.2.2)
       patchright:
         specifier: 1.66.1
         version: 1.66.1
@@ -495,8 +495,8 @@ importers:
         specifier: 1.99.0
         version: 1.99.0
       '@stylistic/eslint-plugin':
-        specifier: 6.1.1
-        version: 6.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(oxlint@1.99.0)
+        specifier: 6.1.2
+        version: 6.1.2(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(oxlint@1.99.0)
       '@types/crypto-js':
         specifier: 4.2.2
         version: 4.2.2
@@ -1138,8 +1138,8 @@ packages:
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
-  '@hono/zod-openapi@1.7.1':
-    resolution: {integrity: sha512-gUPCziW7Aq+t2W1axxj4q6KtJGTiRCuNVEf0WIofAbgFKmyorBWXxpgxfbaHosbWkQZDGmXJ0Rd53swdD1lvkA==}
+  '@hono/zod-openapi@1.7.2':
+    resolution: {integrity: sha512-1a+1zbc+QOG+oTqyHcG/WYz62p4nV9AWJgCAfx2m0WgACX1ZzIMztTNVk3LzcwboNF6gjkumwDNbEnfA2jUJ5w==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       hono: '>=4.13.18'
@@ -2810,8 +2810,8 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@stylistic/eslint-plugin@6.1.1':
-    resolution: {integrity: sha512-PAMvigVKqKJyZs1swJiQzp4dQ9AmsUTdx79VnQ3MSymN6fuyVEeV1nCTy0pvCW5TZJ/5YZdmnrHxT5y/Wvba2A==}
+  '@stylistic/eslint-plugin@6.1.2':
+    resolution: {integrity: sha512-U3zYQc9E3MrVRhL9sl8xzR7qpde3qE6aD6kEPrIQy8nDtuLNUbZCyAqs3/I8RZkES4b91UCU+WPFUvJ5Zdr93A==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -3194,8 +3194,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@zone-eu/mailsplit@5.4.33':
-    resolution: {integrity: sha512-KG45rlPJ35syyKl7mnCEKIkdiKE5+zc5T64zj1DY5zOPO/3cCPn+wWU8k8xopAJoB/n6B7w/CH4m6TmtJ3rgPQ==}
+  '@zone-eu/mailsplit@5.4.34':
+    resolution: {integrity: sha512-wyP9R3qnHsQP2IigMyubFXy6LP7LGtCUYK4fEK+lB0pScDIDltxuxwOYOHFdSGshSxfgbBn6SvrrqSPZCFpJWw==}
     engines: {node: '>=20.0.0'}
 
   abbrev@3.0.1:
@@ -4079,8 +4079,8 @@ packages:
     resolution: {integrity: sha512-GJFyXMzBJ0PsoY25fwFlo/M8emO5n0w5U6GO3bCFD/5mwuxxOwptAacGM4seBPEe3A7pATofYDbdjB/xNtXTFw==}
     engines: {node: '>=20.20.0'}
 
-  get-uri@8.0.3:
-    resolution: {integrity: sha512-23DSFL9GKYZvpXaRCNR2toUKlp3Qc8pUo0qcfC12QwGTOZkA3xlEDgg+9RjCyF9LMK4+GQ0CjRii3PkIFCCByg==}
+  get-uri@8.0.4:
+    resolution: {integrity: sha512-3hrrHmQCU5IxMBn+gSnGS5CG8xniUpolTFzldTv/ucNWCfoxiYt0uxdr/u2PeSw+cHP3teDMiywTqQDQevXXJw==}
     engines: {node: '>= 20'}
 
   getpass@0.1.7:
@@ -4214,8 +4214,8 @@ packages:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
     engines: {node: '>= 14'}
 
-  https-proxy-agent@9.1.1:
-    resolution: {integrity: sha512-igOoinoVsf0R90H1SLF8wGERwPU316wY84YtLle2F1qJWt+syUowbhM2mEfuum0mrkKjhmv8Z0Nr9QWtXAyh+Q==}
+  https-proxy-agent@9.1.2:
+    resolution: {integrity: sha512-cYk565KB7W670JX2z21B5gMFQv7I01Rhv5yY6RcZSY6Zbv/D0mLkFKuB2meQw0yDfZdQyQLPZWRhgstUmhICPw==}
     engines: {node: '>= 20'}
 
   human-signals@5.0.0:
@@ -4230,6 +4230,10 @@ packages:
     resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
     engines: {node: '>=0.10.0'}
 
+  iconv-lite@0.7.4:
+    resolution: {integrity: sha512-JIWRI772uq3lLY2dGXobofJrNapseScFiTWtnDpC4PP+QnoFjP6AFx0xgTofV5NWnK8U3ZxapTj7HV6jOumurA==}
+    engines: {node: '>=0.10.0'}
+
   identifier-regex@1.1.0:
     resolution: {integrity: sha512-SLX4H/vtcYlYnL7XqnuJKHU7Z8517TgsW9nmQiGOgMCjQ8V/deLYu6bEmbGoXe7WMMhc9+EUGyFFneHja8KabA==}
     engines: {node: '>=18'}
@@ -4241,8 +4245,8 @@ packages:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
     engines: {node: '>= 4'}
 
-  imapflow@2.15.2:
-    resolution: {integrity: sha512-GHBH+GoXppbH6vncds9TKRff95AxQKfwI9OZAVe5QQahH/WL+VXYb4jpftDuLjYeZP0nv85FJopPYxt/zMgVAg==}
+  imapflow@2.15.3:
+    resolution: {integrity: sha512-xgTbCW/A3vBcDVKxNDmlBf+ULxkhLX65wgjHWXkiWHhwig5wPLECJp7caJ0zG7gE63/xKYbPysexSzmKzP0Drg==}
     engines: {node: '>=20.0.0'}
 
   import-without-cache@0.4.1:
@@ -4463,8 +4467,8 @@ packages:
     resolution: {integrity: sha512-Nyh3H90B3gRtrcxIe56Ayy7635J0jmh6AbxbQgQae8wrSPQMH5wFqJChiMTB13yKG512L3YspbA5DzumhFTITA==}
     engines: {node: '>=20.0.0'}
 
-  libmime@5.6.5:
-    resolution: {integrity: sha512-2mbKYlwUP2mWys7kUE0MBHNdOndOe++8TIdmGXtt/hMYWSgbjHkSIXyC4jCpVSc/sAox3GSxWn1dSmyiQimLNA==}
+  libmime@5.6.6:
+    resolution: {integrity: sha512-Ff+OiqqiwjIsiNCr+yWTVT7s4TW48aWXfWS7oVZ348sj4bG389FX1G0sy2s5f8pkuYpDHYwrKCxeLKGWRJS8ow==}
     engines: {node: '>=20.0.0'}
 
   libqp@3.0.2:
@@ -5037,12 +5041,12 @@ packages:
     resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
-  pac-proxy-agent@9.1.2:
-    resolution: {integrity: sha512-YmyyYjvYAWmnGP9LIVlcxnipL0rh67inxBH+lnN5a8zdC5d7IIRe/gVGK7TA00h6pZAJOCGLvFc7Uwx98GpnOg==}
+  pac-proxy-agent@9.1.4:
+    resolution: {integrity: sha512-RvS0OIG6f1UO/gUsxsmaDkwNQ18Nwi3nra0yCCO/AmDW3qeg23eVtEKXAUhGAeZtDASun83/bFvy2KeuJB7R7A==}
     engines: {node: '>= 20'}
 
-  pac-resolver@9.0.3:
-    resolution: {integrity: sha512-FNgpdyy3fB4+rZDAXDP9Yoxvh1aIvy0rMswxWeIJVDzR73OT7w917WVykgbTZc+TDJUr1Ow4eK/RPoVXdmrufg==}
+  pac-resolver@9.0.4:
+    resolution: {integrity: sha512-sEIoC63XxrVgcvfYaTKz8sFBeyBIIPcavp2QO1/F0+rp8hoTGaHFIyXCLGDK28cl3bw3Z+UJdSEX21m5BgxuBw==}
     engines: {node: '>= 20'}
     peerDependencies:
       quickjs-wasi: ^3.11.0
@@ -6491,7 +6495,7 @@ snapshots:
     dependencies:
       hono: 5.0.6
 
-  '@hono/zod-openapi@1.7.1(hono@5.0.6)(zod@4.6.7)':
+  '@hono/zod-openapi@1.7.2(hono@5.0.6)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.2.0(zod@4.6.7)
       '@hono/zod-validator': 0.9.3(hono@5.0.6)(zod@4.6.7)
@@ -7610,7 +7614,7 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@stylistic/eslint-plugin@6.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(oxlint@1.99.0)':
+  '@stylistic/eslint-plugin@6.1.2(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(oxlint@1.99.0)':
     dependencies:
       '@typescript-eslint/types': 8.75.0
       '@typescript-eslint/visitor-keys': 8.75.0
@@ -7914,10 +7918,10 @@ snapshots:
   '@yuku-toolchain/win32-x64@0.30.2':
     optional: true
 
-  '@zone-eu/mailsplit@5.4.33':
+  '@zone-eu/mailsplit@5.4.34':
     dependencies:
       libbase64: 1.4.1
-      libmime: 5.6.5
+      libmime: 5.6.6
       libqp: 3.0.2
 
   abbrev@3.0.1: {}
@@ -8833,7 +8837,7 @@ snapshots:
     dependencies:
       resolve-pkg-maps: 1.0.0
 
-  get-uri@8.0.3(supports-color@10.2.2):
+  get-uri@8.0.4(supports-color@10.2.2):
     dependencies:
       basic-ftp: 6.2.6
       data-uri-to-buffer: 8.0.1
@@ -9013,7 +9017,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@9.1.1(supports-color@10.2.2):
+  https-proxy-agent@9.1.2(supports-color@10.2.2):
     dependencies:
       agent-base: 9.0.1
       debug: 4.4.3(supports-color@10.2.2)
@@ -9032,6 +9036,10 @@ snapshots:
     dependencies:
       safer-buffer: '@nolyfill/safer-buffer@1.0.44'
 
+  iconv-lite@0.7.4:
+    dependencies:
+      safer-buffer: '@nolyfill/safer-buffer@1.0.44'
+
   identifier-regex@1.1.0:
     dependencies:
       reserved-identifiers: 1.2.0
@@ -9040,13 +9048,13 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  imapflow@2.15.2:
+  imapflow@2.15.3:
     dependencies:
-      '@zone-eu/mailsplit': 5.4.33
+      '@zone-eu/mailsplit': 5.4.34
       encoding-japanese: 2.5.0
-      iconv-lite: 0.7.3
+      iconv-lite: 0.7.4
       libbase64: 1.4.1
-      libmime: 5.6.5
+      libmime: 5.6.6
       libqp: 3.0.2
       pino: 10.3.1
       socks: 2.8.11
@@ -9259,10 +9267,10 @@ snapshots:
 
   libbase64@1.4.1: {}
 
-  libmime@5.6.5:
+  libmime@5.6.6:
     dependencies:
       encoding-japanese: 2.5.0
-      iconv-lite: 0.7.3
+      iconv-lite: 0.7.4
       libbase64: 1.4.1
       libqp: 3.0.2
 
@@ -10077,21 +10085,21 @@ snapshots:
 
   p-map@7.1.2: {}
 
-  pac-proxy-agent@9.1.2(supports-color@10.2.2):
+  pac-proxy-agent@9.1.4(supports-color@10.2.2):
     dependencies:
       agent-base: 9.0.1
       debug: 4.4.3(supports-color@10.2.2)
-      get-uri: 8.0.3(supports-color@10.2.2)
+      get-uri: 8.0.4(supports-color@10.2.2)
       http-proxy-agent: 9.1.1(supports-color@10.2.2)
-      https-proxy-agent: 9.1.1(supports-color@10.2.2)
-      pac-resolver: 9.0.3(quickjs-wasi@3.11.0)
+      https-proxy-agent: 9.1.2(supports-color@10.2.2)
+      pac-resolver: 9.0.4(quickjs-wasi@3.11.0)
       quickjs-wasi: 3.11.0
       socks-proxy-agent: 10.1.1(supports-color@10.2.2)
     transitivePeerDependencies:
       - kerberos
       - supports-color
 
-  pac-resolver@9.0.3(quickjs-wasi@3.11.0):
+  pac-resolver@9.0.4(quickjs-wasi@3.11.0):
     dependencies:
       degenerator: 7.0.3(quickjs-wasi@3.11.0)
       netmask: 2.1.2
