@@ -6,6 +6,20 @@ import { describe, expect, it } from 'vitest';
 import RSS from '@/views/rss';
 
 describe('RSS view', () => {
+    it('keeps each structured author in a separate Dublin Core element', () => {
+        const item = { title: 'Article', author: [{ name: 'Smith, Sam (S.)' }, { name: 'R&D Group' }] };
+        const html = renderToString(<RSS data={{ title: 'Feed', item: [item] }} />);
+        expect(html).toContain('<dc:creator>Smith, Sam (S.)</dc:creator><dc:creator>R&amp;D Group</dc:creator>');
+    });
+
+    it('declares Dublin Core for a DOI without authors', () => {
+        const item = { title: 'Article', doi: '10.1234/ab&cd' };
+        const html = renderToString(<RSS data={{ title: 'Feed', item: [item] }} />);
+        expect(html).toContain('xmlns:dc="http://purl.org/dc/elements/1.1/"');
+        expect(html).toContain('<dc:identifier>doi:10.1234/ab&amp;cd</dc:identifier>');
+        expect(html).not.toContain('<dc:creator>');
+    });
+
     it.each(['audio/mpeg', 'audio/mp4', 'video/mp4'])('preserves the explicit %s enclosure for RSS consumers', async (mimeType) => {
         const html = renderToString(
             <RSS
@@ -99,6 +113,12 @@ describe('RSS view', () => {
 
         expect(html).toContain('xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"');
         expect(html).toContain(`<itunes:duration>${duration}</itunes:duration>`);
+    });
+
+    it.each([true, false])('renders the boolean itunes explicit value %s', (explicit) => {
+        const html = renderToString(<RSS data={{ title: 'Podcast', itunes_author: 'Host', itunes_explicit: explicit }} />);
+
+        expect(html).toContain(`<itunes:explicit>${explicit}</itunes:explicit>`);
     });
 
     it('uses the first attachment when no explicit enclosure is provided', () => {
